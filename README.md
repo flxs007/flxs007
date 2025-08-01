@@ -1,5 +1,5 @@
 ```ps1
-> cat .\felix.json | Out-String | Invoke-Expression # just kidding... or am I?
+> cat .\felix.json | Out-String | Invoke-Expression 
 ```
 
 ```json
