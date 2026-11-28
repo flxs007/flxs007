@@ -7,7 +7,7 @@
   "username": "Felix",
   "aka": "flxs007",
   "stack": ["python", "nodejs", "html"],
-  "age": "18.0.0",
+  "age": "19.0.0",
   "links": {
     "github": "github.com/flxs007",
     "insta": "@felix.stgmn"
