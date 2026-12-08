@@ -1,6 +1,7 @@
 ```ps1
 > cat .\felix.json | Out-String | Invoke-Expression 
 ```
+
 ```json
 {
   "name": "Felix Sugiyama",
@@ -18,7 +19,7 @@
 }
 ```
 
-###
+---
 
 ### `01 / TECH STACK`
 
